@@ -4,7 +4,7 @@
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/<your-username>/TechnicalAssignment.git
+   git clone https://github.com/mm30895/TechnicalAssignment.git
    cd TechnicalAssignment
    ```
 2. **Install dependencies:**
