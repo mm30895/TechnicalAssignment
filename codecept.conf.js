@@ -9,13 +9,14 @@ setCommonPlugins();
 /** @type {CodeceptJS.MainConfig} */
 exports.config = {
   tests: './tests/*_test.js',
-  output: './tests/output',
+  output: './output',
   helpers: {
     Playwright: {
       browser: 'chromium',
       url: 'http://localhost',
       show: true,
-      waitForNavigation: "networkidle0"
+      waitForNavigation: "networkidle0",
+      windowSize: '1200x900',
     }
   },
   include: {
