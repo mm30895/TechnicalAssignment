@@ -39,7 +39,7 @@
 
 ## How would you execute the test in parallel on multiple browsers?
 
-- **Multiple browsers:** I configured the `multiple` section in `codecept.conf.js` with a `profile1` containing **Chromium, Firefox, and WebKit**. This ensures the same tests run across all configured browsers.  
+- **Multiple browsers:** I configured the `multiple` section in `codecept.conf.js` with a `profile1` containing **Chromium, Firefox, and WebKit**. 
 
 - **Parallel execution:** To run tests simultaneously, use the `-workers` flag to specify the number of parallel processes. For example:
 
